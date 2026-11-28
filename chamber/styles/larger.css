@@ -112,5 +112,48 @@
     }
 }
 
+/* DISCOVER PAGE - MEDIUM SCREENS */
+@media screen and (min-width: 641px) and (max-width: 1024px) {
+
+    .discover-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+            "card1 card2"
+            "card3 card3"
+            "card4 card5"
+            "card6 card7"
+            "card8 card8";
+        gap: 25px;
+    }
+
+}
+
+/* DISCOVER PAGE - LARGE SCREENS */
+@media screen and (min-width: 1025px) {
+
+    .discover-grid {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas:
+            "card1 card1 card2"
+            "card3 card4 card4"
+            "card5 card6 card7"
+            "card8 card8 card8";
+        gap: 30px;
+    }
+
+}
+
+/* IMAGE HOVER EFFECT - TABLETS AND DESKTOP */
+@media screen and (min-width: 641px) {
+
+    .discover-card img {
+        transition: transform 0.4s ease;
+    }
+
+    .discover-card img:hover {
+        transform: scale(1.08);
+    }
+
+}
 
 
