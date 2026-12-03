@@ -1,3 +1,4 @@
+import { fetchRecipes } from "./recipe-data.js";
 
 const recipesContainer = document.querySelector("#recipesContainer");
 const categoryFilter = document.querySelector("#categoryFilter");
@@ -11,13 +12,7 @@ let favorites = JSON.parse(localStorage.getItem("favoriteRecipes")) || [];
 // FETCH RECIPES FROM JSON
 async function getRecipes() {
     try {
-        const response = await fetch("data/recipes.json");
-
-        if (!response.ok) {
-            throw new Error("Could not load recipes.");
-        }
-
-        allRecipes = await response.json();
+        allRecipes = await fetchRecipes();
 
         displayRecipes(allRecipes);
 
@@ -128,8 +123,7 @@ menuButton.addEventListener("click", () => {
 // START
 getRecipes();
 
-
-// RECIPE MODAL ELEMENTS
+// RECIPE DETAILS MODAL
 const recipeModal = document.querySelector("#recipeModal");
 const closeModal = document.querySelector("#closeModal");
 
@@ -140,7 +134,6 @@ const modalDescription = document.querySelector("#modalDescription");
 
 // OPEN RECIPE MODAL
 recipesContainer.addEventListener("click", (event) => {
-
     const button = event.target.closest(".details-button");
 
     if (!button) return;
@@ -151,14 +144,14 @@ recipesContainer.addEventListener("click", (event) => {
         recipe.id === recipeId
     );
 
-    if (selectedRecipe) {
-        modalTitle.textContent = selectedRecipe.name;
-        modalCategory.textContent = `Category: ${selectedRecipe.category}`;
-        modalPrepTime.textContent = `Preparation Time: ${selectedRecipe.prepTime}`;
-        modalDescription.textContent = selectedRecipe.description;
+    if (!selectedRecipe) return;
 
-        recipeModal.showModal();
-    }
+    modalTitle.textContent = selectedRecipe.name;
+    modalCategory.textContent = `Category: ${selectedRecipe.category}`;
+    modalPrepTime.textContent = `Preparation Time: ${selectedRecipe.prepTime}`;
+    modalDescription.textContent = selectedRecipe.description;
+
+    recipeModal.showModal();
 });
 
 // CLOSE RECIPE MODAL
