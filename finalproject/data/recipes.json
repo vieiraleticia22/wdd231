@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "name": "Feijoada",
+        "category": "Main Dish",
+        "prepTime": "2 hours",
+        "description": "A traditional Brazilian black bean stew with meat.",
+        "image": "images/feijoada.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Pão de Queijo",
+        "category": "Snack",
+        "prepTime": "40 minutes",
+        "description": "Delicious Brazilian cheese bread made with tapioca flour.",
+        "image": "images/pao-de-queijo.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Brigadeiro",
+        "category": "Dessert",
+        "prepTime": "30 minutes",
+        "description": "A popular Brazilian chocolate sweet.",
+        "image": "images/brigadeiro.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Moqueca",
+        "category": "Main Dish",
+        "prepTime": "50 minutes",
+        "description": "A Brazilian fish stew with coconut milk and vegetables.",
+        "image": "images/moqueca.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Coxinha",
+        "category": "Snack",
+        "prepTime": "1 hour",
+        "description": "A crispy dough snack filled with shredded chicken.",
+        "image": "images/coxinha.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Acarajé",
+        "category": "Snack",
+        "prepTime": "1 hour",
+        "description": "A traditional fried black-eyed pea fritter from Bahia.",
+        "image": "images/acaraje.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Farofa",
+        "category": "Side Dish",
+        "prepTime": "20 minutes",
+        "description": "Toasted cassava flour with butter and seasonings.",
+        "image": "images/farofa.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Vatapá",
+        "category": "Main Dish",
+        "prepTime": "45 minutes",
+        "description": "A creamy Brazilian dish made with bread, coconut milk and spices.",
+        "image": "images/vatapa.jpg"
+    },
+    {
+        "id": 9,
+        "name": "Canjica",
+        "category": "Dessert",
+        "prepTime": "1 hour",
+        "description": "A sweet corn dessert with milk, coconut and cinnamon.",
+        "image": "images/canjica.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Tapioca",
+        "category": "Breakfast",
+        "prepTime": "15 minutes",
+        "description": "A Brazilian crepe made with hydrated cassava starch.",
+        "image": "images/tapioca.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Bolo de Cenoura",
+        "category": "Dessert",
+        "prepTime": "50 minutes",
+        "description": "A soft Brazilian carrot cake with chocolate topping.",
+        "image": "images/bolo-de-cenoura.jpg"
+    },
+    {
+        "id": 12,
+        "name": "Escondidinho",
+        "category": "Main Dish",
+        "prepTime": "1 hour",
+        "description": "A baked dish with mashed cassava and a savory filling.",
+        "image": "images/escondidinho.jpg"
+    },
+    {
+        "id": 13,
+        "name": "Pudim",
+        "category": "Dessert",
+        "prepTime": "1 hour",
+        "description": "A creamy Brazilian condensed milk flan.",
+        "image": "images/pudim.jpg"
+    },
+    {
+        "id": 14,
+        "name": "Arroz Doce",
+        "category": "Dessert",
+        "prepTime": "40 minutes",
+        "description": "Sweet rice pudding with milk and cinnamon.",
+        "image": "images/arroz-doce.jpg"
+    },
+    {
+        "id": 15,
+        "name": "Galinhada",
+        "category": "Main Dish",
+        "prepTime": "50 minutes",
+        "description": "A traditional Brazilian chicken and rice dish.",
+        "image": "images/galinhada.jpg"
+    }
+]

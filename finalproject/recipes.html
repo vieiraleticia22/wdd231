@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore traditional Brazilian homemade recipes, including ingredients, preparation times, and cooking tips.">
+    <meta name="author" content="Leticia Vieira">
+
+    <meta property="og:title" content="Recipes | Brazilian Homemade Recipes">
+    <meta property="og:description" content="Discover delicious and affordable Brazilian recipes.">
+    <meta property="og:type" content="website">
+
+    <title>Recipes | Brazilian Homemade Recipes</title>
+
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <script type="module" src="scripts/recipes.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                Brazilian Homemade Recipes
+            </a>
+
+            <button id="menuButton" aria-label="Open navigation menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="mainNav">
+                <a href="index.html">Home</a>
+                <a href="recipes.html" class="active">Recipes</a>
+                <a href="submit-recipe.html">Submit a Recipe</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <h1>Our Brazilian Recipes</h1>
+
+            <p>
+                Explore our collection of traditional Brazilian
+                homemade recipes. Find something delicious to cook!
+            </p>
+        </section>
+
+        <section class="recipes-section">
+            <h2>Find Your Favorite Recipe</h2>
+
+            <div class="recipe-controls">
+                <label for="categoryFilter">Filter by category:</label>
+
+                <select id="categoryFilter">
+                    <option value="All">All Recipes</option>
+                    <option value="Main Dish">Main Dish</option>
+                    <option value="Snack">Snack</option>
+                    <option value="Dessert">Dessert</option>
+                    <option value="Side Dish">Side Dish</option>
+                    <option value="Breakfast">Breakfast</option>
+                </select>
+            </div>
+
+            <div id="recipesContainer" class="recipes-grid">
+                <p>Loading recipes...</p>
+            </div>
+
+        </section>
+<!-- RECIPE DETAILS MODAL -->
+        <dialog id="recipeModal" class="recipe-modal">
+
+            <div class="modal-content">
+
+            <button id="closeModal" class="close-modal" aria-label="Close recipe details">
+            &times;
+            </button>
+
+            <h2 id="modalTitle">Recipe Name</h2>
+
+            <p id="modalCategory"></p>
+
+            <p id="modalPrepTime"></p>
+
+            <p id="modalDescription"></p>
+
+            </div>
+
+        </dialog>
+
+    </main>
+
+    <footer>
+        <p>
+            &copy; <span id="currentYear"></span>
+            Brazilian Homemade Recipes | Leticia Vieira
+        </p>
+
+        <a href="attributions.html">Attributions</a>
+        <a href="#">JavaScript Demonstration Video</a>
+    </footer>
+
+</body>
+
+</html>

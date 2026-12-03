@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Share your favorite Brazilian homemade recipe with our community.">
+    <meta name="author" content="Leticia Vieira">
+    <meta property="og:title" content="Submit a Recipe | Brazilian Homemade Recipes">
+    <meta property="og:description" content="Share a delicious homemade Brazilian recipe.">
+    <meta property="og:type" content="website">
+    <title>Submit a Recipe | Brazilian Homemade Recipes</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <script type="module" src="scripts/main.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">Brazilian Homemade Recipes</a>
+
+            <button id="menuButton" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+
+            <nav id="mainNav">
+                <a href="index.html">Home</a>
+                <a href="recipes.html">Recipes</a>
+                <a href="submit-recipe.html" class="active">Submit a Recipe</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h1>Share Your Recipe</h1>
+            <p>Do you have a favorite Brazilian recipe? Share it with our community!</p>
+        </section>
+
+        <section class="form-section">
+            <h2>Tell Us About Your Recipe</h2>
+            <form action="thankyou.html" method="get" id="recipeForm">
+            
+                <div class="form-group">
+                    <label for="recipeName">Recipe Name:</label>
+                    <input type="text" id="recipeName" name="recipeName" required>
+                </div>
+            
+                <div class="form-group">
+                    <label for="category">Recipe Category:</label>
+                    <select id="category" name="category" required>
+                        <option value="">Select a category</option>
+                        <option value="Main Dish">Main Dish</option>
+                        <option value="Snack">Snack</option>
+                        <option value="Dessert">Dessert</option>
+                        <option value="Side Dish">Side Dish</option>
+                        <option value="Breakfast">Breakfast</option>
+                    </select>
+                </div>
+            
+                <div class="form-group">
+                    <label for="prepTime">Preparation Time:</label>
+                    <input type="text" id="prepTime" name="prepTime" placeholder="Example: 30 minutes" required>
+                </div>
+            
+                <div class="form-group">
+                    <label for="ingredients">Ingredients:</label>
+                    <textarea id="ingredients" name="ingredients" rows="5" required></textarea>
+                </div>
+            
+                <div class="form-group">
+                    <label for="instructions">Preparation Instructions:</label>
+                    <textarea id="instructions" name="instructions" rows="6" required></textarea>
+                </div>
+            
+                <div class="form-group">
+                    <label for="submitterName">Your Name:</label>
+                    <input type="text" id="submitterName" name="submitterName" required>
+                </div>
+            
+                <div class="form-group">
+                    <label for="email">Your Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+            
+                <button type="submit" class="submit-button">Submit Recipe</button>
+            
+            </form>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentYear"></span> Brazilian Homemade Recipes | Leticia Vieira</p>
+        <a href="attributions.html">Attributions</a>
+        <a href="#">JavaScript Demonstration Video</a>
+    </footer>
+</body>
+
+</html>
